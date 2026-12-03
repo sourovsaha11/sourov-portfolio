@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sourov Saha</title>
+  <meta name="description" content="Sourov Saha is a web design and MERN stack instructor who teaches practical, project-based web development.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: { fontFamily: { sans: ['"Inter Tight"', 'ui-sans-serif', 'system-ui', 'sans-serif'] } } }
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    a:focus-visible { outline: 2px solid #000; outline-offset: 4px; }
+    .photo { filter: grayscale(1) contrast(1.05); transition: filter .5s ease; }
+    .photo:hover { filter: grayscale(0); }
+    .rise { animation: rise .8s ease both; }
+    @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    @media (prefers-reduced-motion: reduce) { .rise { animation: none; } html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body class="bg-white text-black font-sans antialiased">
+
+  <header class="max-w-5xl mx-auto px-6 pt-8 flex items-center justify-between">
+    <a href="#top" class="font-semibold tracking-tight">Sourov Saha</a>
+    <nav class="flex gap-6 text-sm text-neutral-600">
+      <a href="#about" class="hover:text-black">About</a>
+      <a href="#skills" class="hover:text-black">Skills</a>
+      <a href="#experience" class="hover:text-black">Experience</a>
+      <a href="#contact" class="hover:text-black">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top" class="max-w-5xl mx-auto px-6">
+
+    <section class="grid md:grid-cols-[1fr_320px] gap-12 items-center py-16 md:py-28">
+      <div class="rise">
+        <h1 class="text-4xl sm:text-5xl md:text-6xl font-semibold tracking-tight leading-[1.05]">
+          Hi, I’m Sourov Saha. I teach people to design and build for the web.
+        </h1>
+        <p class="mt-6 text-lg text-neutral-600 max-w-md">
+          Web design and MERN stack instructor with hands-on, project-based training.
+        </p>
+        <p class="mt-8 text-sm text-neutral-600">
+          <a class="underline underline-offset-4 hover:text-black" href="mailto:sourovsahapapai0@gmail.com" data-link="email">Email</a> /
+          <a class="underline underline-offset-4 hover:text-black" href="https://github.com/sourovsaha11" data-link="github" target="_blank" rel="noopener">GitHub</a> /
+          <a class="underline underline-offset-4 hover:text-black" href="https://www.linkedin.com/in/sourovsaha7/" data-link="linkedin" target="_blank" rel="noopener">LinkedIn</a>
+        </p>
+      </div>
+      <img src="photo.jpg" alt="Portrait of Sourov Saha" width="900" height="900"
+           class="photo rise w-full max-w-[320px] md:max-w-none aspect-square object-cover rounded-sm">
+    </section>
+
+    <section id="about" class="grid md:grid-cols-[180px_1fr] gap-4 md:gap-12 border-t border-neutral-200 py-12">
+      <h2 class="font-semibold">About</h2>
+      <div class="space-y-4 text-lg leading-relaxed max-w-2xl">
+        <p>I’m a web design and web development instructor with more than three years of hands-on teaching experience.</p>
+        <p>I run practical training sessions, prepare clear learning materials and guide students through real projects, so they build skills they can use at work.</p>
+        <p>Colleagues and supervisors have recognized my professionalism, dedication and technical competence.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="grid md:grid-cols-[180px_1fr] gap-4 md:gap-12 border-t border-neutral-200 py-12">
+      <h2 class="font-semibold">Skills</h2>
+      <div class="grid sm:grid-cols-2 gap-8 max-w-2xl">
+        <div>
+          <h3 class="text-neutral-500 text-sm mb-3">Development</h3>
+          <ul class="space-y-1.5 text-lg">
+            <li>HTML &amp; CSS</li>
+            <li>JavaScript</li>
+            <li>Tailwind CSS</li>
+            <li>React</li>
+            <li>Node.js &amp; Express.js</li>
+            <li>MongoDB</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-neutral-500 text-sm mb-3">Teaching</h3>
+          <ul class="space-y-1.5 text-lg">
+            <li>Web design training</li>
+            <li>Hands-on instruction</li>
+            <li>Learning material preparation</li>
+            <li>Project guidance</li>
+            <li>Student mentoring</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="grid md:grid-cols-[180px_1fr] gap-4 md:gap-12 border-t border-neutral-200 py-12">
+      <h2 class="font-semibold">Experience</h2>
+      <ol class="max-w-2xl divide-y divide-neutral-200">
+        <li class="py-5 first:pt-0 grid sm:grid-cols-[170px_1fr] gap-1 sm:gap-6">
+          <p class="text-neutral-500">Dec 2025 – Nov 2026</p>
+          <div>
+            <h3 class="text-lg font-medium">MERN Stack Instructor</h3>
+            <p class="text-neutral-600 mt-1">Taught full-stack development with MongoDB, Express.js, React and Node.js through practical sessions and projects.</p>
+          </div>
+        </li>
+        <li class="py-5 last:pb-0 grid sm:grid-cols-[170px_1fr] gap-1 sm:gap-6">
+          <p class="text-neutral-500">Jun 2023 – Nov 2025</p>
+          <div>
+            <h3 class="text-lg font-medium">Web Design Instructor</h3>
+            <p class="text-neutral-600 mt-1">Conducted web design training, prepared learning materials and guided students through hands-on projects.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="contact" class="grid md:grid-cols-[180px_1fr] gap-4 md:gap-12 border-t border-neutral-200 py-12">
+      <h2 class="font-semibold">Contact</h2>
+      <div class="max-w-2xl">
+        <p class="text-2xl sm:text-3xl font-semibold tracking-tight leading-snug">
+          Want to learn with me or work together? Send me an email.
+        </p>
+        <p class="mt-6 text-neutral-600">
+          <a class="underline underline-offset-4 hover:text-black" href="mailto:sourovsahapapai0@gmail.com" data-link="email">sourovsahapapai0@gmail.com</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="max-w-5xl mx-auto px-6 py-10 border-t border-neutral-200 text-sm text-neutral-500 flex justify-between">
+    <span>© <span id="year">2026</span> Sourov Saha</span>
+    <a href="#top" class="hover:text-black">Back to top</a>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
